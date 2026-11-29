@@ -204,6 +204,7 @@ https://leetcode.com/u/shraddhass/
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -248,4 +249,8 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
