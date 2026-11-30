@@ -17,6 +17,7 @@ https://leetcode.com/u/shraddhass/
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -121,6 +122,7 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -253,4 +255,8 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
