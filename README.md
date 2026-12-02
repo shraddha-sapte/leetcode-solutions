@@ -8,6 +8,7 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0137-single-number-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0137-single-number-ii) |
@@ -44,6 +45,7 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
@@ -111,6 +113,7 @@ https://leetcode.com/u/shraddhass/
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0414-third-maximum-number](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -293,4 +296,12 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
