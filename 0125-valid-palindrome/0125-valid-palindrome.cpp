@@ -1,15 +1,29 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-       string str ="";
-       for(char c:s){
-            if(isalnum(c)){
-                str+= tolower(c);
+        int left = 0;
+        int right = s.size() - 1;
 
+        while (left < right) {
+
+            // Skip non-alphanumeric characters
+            if (!isalnum(s[left])) {
+                left++;
+            }
+            else if (!isalnum(s[right])) {
+                right--;
+            }
+            else {
+                // Compare lowercase characters
+                if (tolower(s[left]) != tolower(s[right])) {
+                    return false;
+                }
+
+                left++;
+                right--;
             }
         }
-        string rev=str;
-        reverse(rev.begin(),rev.end());
-        return str== rev;
+
+        return true;
     }
 };
