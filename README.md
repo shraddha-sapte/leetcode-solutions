@@ -29,6 +29,7 @@ https://leetcode.com/u/shraddhass/
 | [1480-running-sum-of-1d-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2747-count-zero-request-servers](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -215,6 +216,7 @@ https://leetcode.com/u/shraddhass/
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
@@ -286,6 +288,7 @@ https://leetcode.com/u/shraddhass/
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
 |  |
 | ------- |
@@ -326,4 +329,16 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
