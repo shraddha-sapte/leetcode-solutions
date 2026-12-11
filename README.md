@@ -61,6 +61,7 @@ https://leetcode.com/u/shraddhass/
 | [0977-squares-of-a-sorted-array](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -79,6 +80,7 @@ https://leetcode.com/u/shraddhass/
 | [3331-find-subtree-sizes-after-changes](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
