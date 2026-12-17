@@ -49,6 +49,7 @@ https://leetcode.com/u/shraddhass/
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Two Pointers
 |  |
@@ -299,6 +300,7 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
