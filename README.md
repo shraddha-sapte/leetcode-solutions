@@ -47,6 +47,7 @@ https://leetcode.com/u/shraddhass/
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3693-climbing-stairs-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
@@ -230,6 +231,7 @@ https://leetcode.com/u/shraddhass/
 | [0137-single-number-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0672-bulb-switcher-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Math
@@ -293,6 +295,7 @@ https://leetcode.com/u/shraddhass/
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Heap (Priority Queue)
@@ -338,6 +341,7 @@ https://leetcode.com/u/shraddhass/
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Design
 |  |
 | ------- |
@@ -374,6 +378,7 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -398,4 +403,8 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
