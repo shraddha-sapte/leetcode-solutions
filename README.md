@@ -205,6 +205,7 @@ https://leetcode.com/u/shraddhass/
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/shraddha-sapte/leetcode-solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -407,4 +408,8 @@ https://leetcode.com/u/shraddhass/
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shraddha-sapte/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
